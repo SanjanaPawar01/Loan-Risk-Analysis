@@ -27,3 +27,7 @@ The dashboard provides insights into loan distribution, borrower credit scores, 
 
 ## Key Insights
 The analysis highlights patterns in borrower credit scores, employment categories, income levels, and loan default risk.
+
+<img width="544" height="495" alt="Capture" src="https://github.com/user-attachments/assets/b555ab53-ef23-41d9-a789-1f89329213e0" />
+
+
